@@ -151,7 +151,7 @@ Test accuracy: 0.9902
 
 ![Acc history](mnist_study/image/01_plt_acc_history.png)
 
-![Loss history](./image/01_plt_loss_history.png)
+![Loss history](mnist_study/image/01_plt_loss_history.png)
 
 
 ## 考察
