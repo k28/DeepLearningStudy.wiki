@@ -149,9 +149,9 @@ Droputを入れた方が、学習データに対する学習を抑えること�
 
 ## 履歴
 
-[1. とりあえず組んでみた](01_mnist_basic)
-[2. Dropoutを追加して過学習を防げるか確認](02_mnist_basic)
-[3. Dropoutをさらに追加して確認して見る](03_mnist_basic)
+[1. とりあえず組んでみた](01_mnist_basic)  
+[2. Dropoutを追加して過学習を防げるか確認](02_mnist_basic)  
+[3. Dropoutをさらに追加して確認して見る](03_mnist_basic)  
 
 
 
