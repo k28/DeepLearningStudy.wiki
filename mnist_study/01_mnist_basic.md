@@ -2,7 +2,7 @@
 とりあえずKerasで組んでみて動作を確認する
 
 ## ソース
-```
+```python
 # coding:utf-8
 
 #
@@ -148,8 +148,8 @@ Epoch 20/20
 Test loss: 0.0502108899755
 Test accuracy: 0.9902
 
-![Acc history](image/01_plt_acc_history.pdf "Acc history")
-![Loss history](image/01_plt_loss_history.pdf "loss history")
+![Acc history](image/01_plt_acc_history.png "Acc history")
+![Loss history](image/01_plt_loss_history.png "loss history")
 
 
 ## 考察
