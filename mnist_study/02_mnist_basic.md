@@ -152,8 +152,8 @@ Epoch 20/20
 Test loss: 0.0354843170603
 Test accuracy: 0.9905
 
-![acc history](mnist_study/image/02_plt_acc_history.pdf)
-![loss history](mnist_study/image/02_plt_loss_history.pdf)
+![acc history](mnist_study/image/02_plt_acc_history.png)
+![loss history](mnist_study/image/02_plt_loss_history.png)
 
 
 ## 考察
