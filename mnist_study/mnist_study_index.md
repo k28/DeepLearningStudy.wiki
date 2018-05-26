@@ -14,6 +14,25 @@ Using TensorFlow backend.
 >>> 
 ```
 
+## 内容
+ネットワークは以下の形
+```
+画像 -> 1.Conv -> ReLU -> 2.Pooling -> 3.Affine -> ReLU -> 4.Affine -> Softmax
+```
+
+#### 1.Conv
+畳み込み層, Filter:30, Filter Size:(5,5), Pading:0, Strides:1
+
+#### 2.Pooling
+Maxプーリング
+
+#### 3.Affine
+100層の隠れ層(全結合層)
+
+#### 4.Affine
+出力層10層の全結合層
+
+
 ## ソース
 
 ```python
