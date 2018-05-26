@@ -75,7 +75,7 @@ model.add(Dense(num_classes, activation='softmax'))
 
 #
 # 損失関数 交差エントロピー誤差平均
-# 最適化関数 Adam
+# 最適化関数 Adadelta
 #
 model.compile(loss=keras.losses.categorical_crossentropy,
         optimizer=keras.optimizers.Adadelta(),
